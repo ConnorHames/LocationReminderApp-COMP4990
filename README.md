@@ -85,7 +85,7 @@ Since the app has not been deployed to an app store, you can run it locally by f
 
 1.  Login/Register: Use the login or register buttons to access your account.
 
-2.  Set Reminders: Navigate to the reminder setting screen and input the location and task details.
+2.  Set Reminders: Navigate to the reminder settings screen and input the location and task details.
 
 3.  Manage Reminders: View, edit, or delete your reminders from the reminder management screen.
 
@@ -94,7 +94,7 @@ Since the app has not been deployed to an app store, you can run it locally by f
 5.  Organize Reminders: Sort reminders alphabetically, by completion status, or most recently added.
 
 ### Contributing
-We welcome contributions from the community! Please follow these steps to contribute:
+Welcome contributions from the community! Please follow these steps to contribute:
 
 1.  Fork the repository.
 
