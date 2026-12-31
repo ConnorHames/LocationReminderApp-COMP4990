@@ -68,7 +68,7 @@ Since the app has not been deployed to an app store, you can run it locally by f
 
 1. Clone the repository:  
    ```bash
-   git ConnorHames/LocationReminderApp-COMP4990
+   git clone ConnorHames/LocationReminderApp-COMP4990
 2.  Navigate to the project folder:
     ```bash
     cd LocationReminderApp-COMP4990
