@@ -4,7 +4,7 @@ Welcome to the Location Based Reminder App! This app helps you set reminders bas
 
 ## Features
 
-- **Location-Based Reminders**: Set reminders that trigger when you arrive at or leave a specific location.
+- **Location-Based Reminders**: Get a notification when you arrive within 50 metres of a saved location.
 - **User Authentication**: Secure login and registration process to keep your data safe.
 - **Map Integration**: View locations on an interactive map for easy reminder setting.
 - **Location Search Functionality**: Find specific places and set reminders directly from the map.
@@ -66,21 +66,32 @@ Welcome to the Location Based Reminder App! This app helps you set reminders bas
 
 Since the app has not been deployed to an app store, you can run it locally by following these steps:
 
-1. Clone the repository:  
-   ```bash
-   git clone ConnorHames/LocationReminderApp-COMP4990
-2.  Navigate to the project folder:
-    ```bash
-    cd LocationReminderApp-COMP4990
-3.  Install dependencies:
-    ```bash
-    npm install
-4.  Configure environment variables if required.
+1. Clone the repository:
 
-5.  Start the development server:
-    ```bash
-    npm start
-    
+   ```bash
+   git clone https://github.com/ConnorHames/LocationReminderApp-COMP4990.git
+   ```
+
+2. Navigate to the app folder:
+
+   ```bash
+   cd LocationReminderApp-COMP4990/location-based-reminder-app-main
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. To use location search, add your own Google Maps API key, with the Places API enabled, after `&key=` in `src/components/bottomSheet/BottomSheetSearch.js`. Don't commit your key.
+
+5. Start the development server:
+
+   ```bash
+   npm start
+   ```
+
 ### Usage
 
 1.  Login/Register: Use the login or register buttons to access your account.
@@ -94,7 +105,7 @@ Since the app has not been deployed to an app store, you can run it locally by f
 5.  Organize Reminders: Sort reminders alphabetically, by completion status, or most recently added.
 
 ### Contributing
-Welcome contributions from the community! Please follow these steps to contribute:
+Contributions are welcome! Please follow these steps to contribute:
 
 1.  Fork the repository.
 
